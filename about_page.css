@@ -1,0 +1,317 @@
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+    background:#1b5e20;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo img{
+    width:60px;
+    height:60px;
+}
+
+.logo h1{
+    color:white;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+nav ul li {
+    padding: 4px 5px;
+
+    transition: .3s;
+
+    font-weight:bold;
+}
+
+
+.about-section{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:30px;
+
+}
+
+
+.about-card{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:10px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+    transition:.3s;
+
+}
+
+
+.about-card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+
+.about-card h2{
+
+    color:#1b5e20;
+
+}
+
+
+
+
+
+/*CORE VALUES*/
+
+
+.values{
+
+    background:#eef6ef;
+
+}
+
+
+.values h2{
+
+    text-align:center;
+
+    color:#1b5e20;
+
+}
+
+
+.value-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:25px;
+
+    margin-top:30px;
+
+}
+
+
+.value-box{
+
+    background:white;
+
+    padding:25px;
+
+    text-align:center;
+
+    border-radius:10px;
+
+    box-shadow:0 4px 12px rgba(0,0,0,.1);
+
+}
+
+
+.value-box h3{
+
+    color:#2e7d32;
+
+}
+
+
+
+
+
+/*OBJECTIVES */
+
+
+.objectives{
+
+    background:white;
+
+}
+
+
+.objectives h2{
+
+    color:#1b5e20;
+
+    text-align:center;
+
+}
+
+
+.objectives ul{
+
+    max-width:800px;
+
+    margin:30px auto;
+
+}
+
+
+.objectives li{
+
+    background:#f1f8e9;
+
+    margin:10px 0;
+
+    padding:15px;
+
+    border-left:5px solid #2e7d32;
+
+}
+
+
+
+
+
+/*LEADERSHIP TEAM */
+
+
+.leadership h2{
+
+    text-align:center;
+
+    color:#1b5e20;
+
+}
+
+
+.team-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:30px;
+
+}
+
+
+.team-card{
+
+    background:white;
+
+    text-align:center;
+
+    border-radius:10px;
+
+    overflow:hidden;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+
+}
+
+
+.team-card img{
+
+    height:280px;
+
+    object-fit:cover;
+
+}
+
+
+.team-card h3{
+
+    margin-top:20px;
+
+    color:#1b5e20;
+
+}
+
+
+.team-card p{
+
+    padding-bottom:20px;
+
+}
+
+
+
+
+
+/* WHY US SECTION */
+
+
+.why-us{
+
+    background:#2e7d32;
+
+    color:white;
+
+    text-align:center;
+    height:140px;
+
+}
+
+
+.why-us h2{
+
+    color:white;
+
+}
+
+
+.why-us p{
+
+    max-width:850px;
+
+    margin:auto;
+
+    font-size:18px;
+
+}
+
+
+
+
+
+/* MOBILE RESPONSIVENESS */
+
+
+@media(max-width:768px){
+
+
+.page-banner h2{
+
+    font-size:32px;
+
+}
+
+
+.about-section{
+
+    grid-template-columns:1fr;
+
+}
+
+
+.team-card img{
+
+    height:230px;
+
+}
+
+
+}

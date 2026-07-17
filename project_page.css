@@ -1,0 +1,253 @@
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+    background:#1b5e20;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo img{
+    width:60px;
+    height:60px;
+}
+
+.logo h1{
+    color:white;
+}nav ul{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+nav ul li {
+    padding: 4px 5px;
+
+    transition: .3s;
+
+    font-weight:bold;
+}
+
+
+
+.projects-section h2{
+
+    text-align:center;
+
+    color:#1b5e20;
+
+    margin-bottom:40px;
+
+}
+
+
+
+.projects-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+    gap:30px;
+
+}
+
+
+
+.project-card{
+
+    background:white;
+
+    border-radius:10px;
+
+    overflow:hidden;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+
+    transition:.3s;
+
+}
+
+
+
+.project-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+
+
+.project-card img{
+
+    height:230px;
+
+    object-fit:cover;
+
+}
+
+
+
+.project-card h3{
+
+    color:#1b5e20;
+
+    padding:20px 20px 10px;
+
+}
+
+
+
+.project-card p{
+
+    padding:0 20px;
+
+}
+
+
+
+
+/*PROJECT INFORMATION TABLE*/
+
+
+.project-card table{
+
+    width:90%;
+
+    margin:20px auto;
+
+    border-collapse:collapse;
+
+}
+
+
+
+.project-card th{
+
+    background:#2e7d32;
+
+    color:white;
+
+    padding:10px;
+
+    text-align:left;
+
+}
+
+
+
+.project-card td{
+
+    padding:10px;
+
+    border-bottom:1px solid #ddd;
+
+}
+
+
+
+
+
+.project-card tr:nth-child(even){
+
+    background:#f1f8e9;
+
+}
+
+
+
+
+
+/*ROJECT IMPACT SECTION*/
+
+
+.impact{
+
+    background:#eef6ef;
+
+}
+
+
+
+.impact h2{
+
+    text-align:center;
+
+    color:#1b5e20;
+
+    margin-bottom:35px;
+
+}
+
+
+
+.impact-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+
+    gap:25px;
+
+}
+
+
+
+.impact-box{
+
+    background:white;
+
+    padding:30px;
+
+    text-align:center;
+
+    border-radius:10px;
+
+    box-shadow:0 4px 12px rgba(0,0,0,.1);
+
+}
+
+
+
+.impact-box h3{
+
+    font-size:35px;
+
+    color:#2e7d32;
+
+}
+
+
+
+
+/*PROJECT MOBILE VIEW*/
+
+
+@media(max-width:768px){
+
+
+.projects-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+
+.project-card img{
+
+    height:200px;
+
+}
+
+
+}
